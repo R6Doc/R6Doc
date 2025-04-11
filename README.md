@@ -35,7 +35,7 @@
 
 - 💬 Ask me about **AWS, Firebase, Nodejs, React, Pentesting**
 
-- 📫 Feel free to reach me out **michaelgalindez274@gmail.com**
+- 📫 Feel free to reach me out ****
 <!--Intro end-->
 
 
